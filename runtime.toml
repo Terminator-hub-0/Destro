@@ -1,0 +1,6 @@
+# Conservative defaults. Network and command execution remain disabled.
+max_input_file_bytes = 20971520
+allow_network = false
+allow_filesystem_write = false
+allow_command_execution = false
+allow_security_testing = false
