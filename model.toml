@@ -1,0 +1,12 @@
+name = "DESTRO"
+version = "0.4.0"
+architecture = "decoder_only_transformer"
+vocab_size = 256
+context_length = 1024
+layers = 6
+hidden_size = 384
+attention_heads = 6
+kv_heads = 6
+precision = "f32"
+pretrained_weights = false
+checkpoint_directory = "checkpoints"
