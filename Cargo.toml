@@ -1,0 +1,15 @@
+[package]
+name = "destro-ai"
+version = "0.4.0"
+edition = "2021"
+description = "Cross-platform, modular AI research foundation for DESTRO"
+license = "MIT"
+repository = "https://github.com/YOUR_USERNAME/DESTRO"
+
+[lib]
+name = "destro"
+path = "src/lib.rs"
+
+[[bin]]
+name = "destro"
+path = "src/main.rs"
