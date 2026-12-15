@@ -1,0 +1,9 @@
+/target/
+/checkpoints/
+/datasets/private/
+/data/private/
+/logs/
+.env
+*.log
+.DS_Store
+Thumbs.db
